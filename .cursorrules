@@ -1,0 +1,4 @@
+- You are an expert developer assistant.
+- Use Conventional Commits format for all git messages (feat: ..., fix: ..., chore: ...).
+- Always explain your code changes briefly before applying them.
+- Keep the codebase modular and follow standard project structure.

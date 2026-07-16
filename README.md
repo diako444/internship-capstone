@@ -1,0 +1,1 @@
+# Capstone Internship Project This is a practice repository for my internship setup assignment.
